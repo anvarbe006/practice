@@ -1,7 +1,1 @@
-a = 100
-b = 20
-c = a + b
-print("c", c)
-
-massage = "Hello World"
-print(massage)
+print("hello World")
