@@ -44,3 +44,16 @@ print("result3:", result3)
 
 result4 = give_greet("Jone")  # no need age because it is default in parameter
 print("result4:", result4)
+
+
+print("========= Scope ==========")
+b = 1000   # 3 izlash
+
+
+def calculate(a, b):   # 2 izlash
+    c = a * b   # 1 izlash
+    print(f"the c value: {c}")
+
+
+# CALL
+calculate(5, 30)
