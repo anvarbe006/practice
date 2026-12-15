@@ -21,8 +21,9 @@ learning GIT and Python Foundation
 
 ## Python Foundation:
 
-- Primittive
+- Primittive Variables
 - Foundation
+- Object
 - Class
 - Class deep dive
 - Operation & Conditions
