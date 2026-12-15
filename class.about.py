@@ -53,3 +53,46 @@ print(f"new_message:", new_message)
 
 # static method
 Person.explain()
+
+
+print("===== Special/magic methods  ======")
+# Python'smost common special methods are below:
+# __init__ __new__ __str__ __call__ __getitem__ __eq__ __len__ ...
+
+
+class Car():
+    # state
+    desciption = "this class maker cars"
+
+    # constructor
+    def __new__(cls, *args):
+        print(f"*__new__*")
+        return super().__new__(cls)
+
+    def __init__(self, name, year):  # __init__ => initialize special method
+        self.name = name
+        self.year = year
+
+    def start_engine(self):
+        print(f"the {self.name} started engine!")
+
+    def stop_engine(self):
+        print(f"the {self.name} stopped engine!")
+
+    def __str__(self):
+        return f"{self.name} was produced in {self.year} year!"
+
+    def __call__(self):
+        print(f"Object called as function")
+        return True
+
+
+my_car = Car("Ferrai", 2025)
+my_car.start_engine()
+my_car.stop_engine()
+
+print("-----")
+your_car = Car("tayyota", 2026)
+print(your_car)
+responce = your_car()  # call
+print("responce:", responce)
