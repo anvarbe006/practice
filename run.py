@@ -1,4 +1,7 @@
 # Dunder __builtins__, __init__
+# dunder pathonning ichki qurilish mehanizimi
+# __builtins__lar paythonning system variablelari
+# __init__ paythonning methodlari
 message = "Python: everything is object!"
 print(message)
 

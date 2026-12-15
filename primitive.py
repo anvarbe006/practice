@@ -1,10 +1,10 @@
 # print("===== number =====")
 # in JAVA, variable is a name storeage location!
-# in Python, variable is named referance!
+# in Python, variable is named REFERANCE!
 
 # count = 100
 # count_type = type(count)
-#  print("count:", count)
+# print("count:", count)
 # print(f"the count: {count} and type: {count_type}")
 
 # result1 = count.bit_count()  # method
@@ -45,8 +45,8 @@ print(f"the value is numeric: {result}")
 # TRUTHY: true 100 -100 "MIT"
 # FALSY: False 0 " " None
 
-test_falsy = "" or False or None or 0
-print("the test_falsy:", bool(test_falsy))
+# test_falsy = "" or False or None or 0
+# print("the test_falsy:", bool(test_falsy))
 
-test_truthy = "MIT"
-print("the test_truthy:", bool(test_truthy))
+# test_truthy = "MIT"
+# print("the test_truthy:", bool(test_truthy))
