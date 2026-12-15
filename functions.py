@@ -28,3 +28,19 @@ print("result1:", result1)
 
 result2 = greet("justin")
 print("result2:", result2)
+
+print("========= Keyword & default arguments ==========")
+
+# DEFINE
+
+
+def give_greet(name, age=22):  # age=22 => default argument
+    print("give_greet is executed")
+    return f"HI {name}, you are {age} years old!"
+
+
+result3 = give_greet(name="Justin", age=28)  # keyword argument
+print("result3:", result3)
+
+result4 = give_greet("Jone")  # no need age because it is default in parameter
+print("result4:", result4)
